@@ -1,6 +1,6 @@
 # AI safety fellowship research themes
 
-Data and notebook for my LessWrong post on what AI safety fellowships offer their fellows. I collected the public project and mentor-stream listings from four programs (**MATS, SPAR, Pivotal and AI Safety Camp**, cohorts 2021–2027), tagged each with technical research themes, and looked at how those themes are spread across programs, mentors and years.
+Data and notebook for my LessWrong post, [AI Safety Research Landscape Through the Lens of Fellowships](https://www.lesswrong.com/posts/yyW9rifbXMe6BgkPi/ai-safety-research-landscape-through-the-lens-of-fellowships), on what AI safety fellowships offer their fellows. The public project and mentor-stream listings from four programs, **MATS, SPAR, Pivotal and AI Safety Camp** across cohorts 2021–2027, were collected and tagged with technical research themes by Claude Opus 5.5. The notebook looks at how those themes are spread across programs, mentors and years.
 
 ## Files
 
